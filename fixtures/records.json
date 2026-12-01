@@ -1,0 +1,150 @@
+{
+  "rig": {
+    "bladeAngles": [
+      0,
+      120,
+      240
+    ],
+    "heatBudget": 14,
+    "heatProbe": 5,
+    "pitchProbeTicks": 4,
+    "settle": 6,
+    "evalWindow": [
+      12,
+      48
+    ],
+    "referenceMin": 1
+  },
+  "sensorGain": {
+    "ice": [
+      0.9,
+      1.2
+    ],
+    "pitchBias": [
+      0.7,
+      1.1
+    ]
+  },
+  "events": [
+    {
+      "device": "key",
+      "kind": "mark",
+      "tick": 12,
+      "count": 29,
+      "blade": "A"
+    },
+    {
+      "device": "nacelle",
+      "kind": "vector",
+      "tick": 15,
+      "rpmRange": [
+        17,
+        19
+      ],
+      "v": [
+        2.2,
+        1.5
+      ],
+      "phaseCandidates": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "device": "pitch",
+      "kind": "requested",
+      "tick": 17,
+      "blade": "A",
+      "angle": 4,
+      "rev": 2
+    },
+    {
+      "device": "pitch",
+      "kind": "read",
+      "tick": 19,
+      "blade": "A",
+      "angle": [
+        1.7,
+        2.1
+      ],
+      "rev": 1
+    },
+    {
+      "device": "heat",
+      "kind": "accepted",
+      "tick": 20,
+      "blade": "B",
+      "id": "e5",
+      "units": 5
+    },
+    {
+      "device": "heat",
+      "kind": "actual",
+      "tick": 23,
+      "blade": "B",
+      "id": "e5",
+      "units": 5
+    },
+    {
+      "device": "cam",
+      "kind": "iceFall",
+      "tick": 25,
+      "blade": "B"
+    },
+    {
+      "device": "nacelle",
+      "kind": "vector",
+      "tick": 27,
+      "rpmRange": [
+        17,
+        19
+      ],
+      "v": [
+        1.7,
+        0.9
+      ],
+      "phaseCandidates": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "device": "key",
+      "kind": "mark",
+      "tick": 30,
+      "count": 35,
+      "blade": "B"
+    },
+    {
+      "device": "nacelle",
+      "kind": "vector",
+      "tick": 34,
+      "rpmRange": [
+        17,
+        19
+      ],
+      "v": [
+        0.9,
+        0.7
+      ],
+      "phaseCandidates": [
+        "B"
+      ]
+    },
+    {
+      "device": "pitch",
+      "kind": "home",
+      "tick": 33,
+      "blade": "A",
+      "rev": 2
+    },
+    {
+      "device": "heat",
+      "kind": "actual",
+      "tick": 23,
+      "blade": "B",
+      "id": "e5",
+      "units": 5
+    }
+  ]
+}
