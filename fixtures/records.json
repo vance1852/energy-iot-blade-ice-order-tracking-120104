@@ -139,6 +139,37 @@
       "rev": 2
     },
     {
+      "device": "temp",
+      "kind": "read",
+      "tick": 23,
+      "blade": "B",
+      "celsius": [
+        -4,
+        -2
+      ]
+    },
+    {
+      "device": "temp",
+      "kind": "read",
+      "tick": 31,
+      "blade": "B",
+      "celsius": [
+        1,
+        3
+      ]
+    },
+    {
+      "device": "pitch",
+      "kind": "read",
+      "tick": 35,
+      "blade": "A",
+      "angle": [
+        3.8,
+        4.1
+      ],
+      "rev": 2
+    },
+    {
       "device": "heat",
       "kind": "actual",
       "tick": 23,
